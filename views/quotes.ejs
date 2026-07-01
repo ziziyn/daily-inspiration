@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Daily Inspiration</title>
+
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<h1>🌟 Daily Inspiration 🌟</h1>
+
+<div class="container">
+
+<% quotes.forEach(q => { %>
+
+<div class="card">
+
+    <p>"<%= q.text %>"</p>
+
+    <h4>- <%= q.author %></h4>
+
+</div>
+
+<% }) %>
+
+</div>
+
+</body>
+</html>
